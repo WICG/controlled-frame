@@ -2718,7 +2718,7 @@ To <dfn data-lt='fire a "loadredirect" event'>fire a {{LoadRedirectEvent}}</dfn>
 |e| given <{controlledframe}> element |target|, an [=/URL=] |oldUrl|, an
 [=/URL=] |newUrl|, and a boolean |isTopLevel|, run the following steps:
 
-1. Let |info| be a [=new=] {{LoadInfo}} with the following attributes:
+1. Let |info| be a [=new=] {{LoadRedirectInfo}} with the following attributes:
 
       : {{LoadRedirectInfo/oldUrl}}
       :: The result of [=serializing an URL=] given |oldUrl|
