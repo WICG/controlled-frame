@@ -2948,7 +2948,7 @@ For [=request a position=] (geolocation):
 
       1. <ins>Let |embedderGeolocation| be the {{Navigator/geolocation}} of |embedderNavigator|.</ins>
 
-      1. <ins>Return the result of [=request a position=] with |embedderGeolocation|, <var ignore=''>successCallback</var>, <var ignore=''>errorCallback</var>, <var ignore=''>options</var>, and <var ignore=''>whatchId</var>.</ins>
+      1. <ins>Return the result of [=request a position=] with |embedderGeolocation|, <var ignore=''>successCallback</var>, <var ignore=''>errorCallback</var>, <var ignore=''>options</var>, and <var ignore=''>watchId</var> if it was passed.</ins>
 
 Note: Other permissions will be monkey-patched similarly to geolocation. But the
     details are elided in this document for brevity.
