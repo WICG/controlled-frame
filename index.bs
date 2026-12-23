@@ -1831,7 +1831,7 @@ dictionary ImageDetails {
 
   1. If |options| has field "format":
 
-      1. Let |optionsFormat| be |options|["format"].
+      1. Set |optionsFormat| to |options|["format"].
 
   1. If |optionsFormat| is an unrecognized format, then [=reject an embedder
       promise=] given |controlledframe|, |resultPromise|, and a {{TypeError}},
@@ -1839,7 +1839,7 @@ dictionary ImageDetails {
 
   1. If |options| has field "quality":
 
-      1. Let |optionsQuality| be |options|["quality"].
+      1. Set |optionsQuality| to |options|["quality"].
 
   1. If |optionsQuality| is not an integer or is not between 0 and 100
      inclusive, then [=reject an embedder promise=] given |controlledframe|,
