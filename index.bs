@@ -14,7 +14,7 @@ Editor: Robbie McElrath 139758, Google LLC https://google.com, rmcelrath@chromiu
 Editor: Zelin Liu 164998, Google LLC https://google.com, zelin@chromium.org
 
 Group: WICG
-Markup Shorthands: markdown yes
+Markup Shorthands: markdown yes, markdown-blockquotes yes
 </pre>
 
 <style>
@@ -265,6 +265,7 @@ spec:infra; type:dfn; for:/; text:set
 spec:infra; type:dfn; text:list
 spec:infra; type:dfn; text:byte sequence
 spec:infra; type:dfn; text:user agent
+spec:url; type:dfn; text:ip address
 spec:webidl; type:dfn; text:attribute
 spec:webidl; type:interface; text:long
 </pre>
