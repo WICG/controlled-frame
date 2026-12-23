@@ -373,7 +373,7 @@ interface HTMLControlledFrameElement : HTMLElement {
     Promise<undefined> setZoomMode(DOMString zoomMode);
 
     // Capture methods.
-    Promise<undefined> captureVisibleRegion(optional ImageDetails options = {});
+    Promise<USVString> captureVisibleRegion(optional ImageDetails options = {});
     undefined print();
 
     // Events.
@@ -1805,10 +1805,9 @@ The <dfn method for=HTMLControlledFrameElement>setZoom(|zoomFactor|)</dfn> metho
 <!-- ====================================================================== -->
 
 <xmp class="idl">
-// One of |code| or |file| must be specified but not both.
 dictionary ImageDetails {
   DOMString format;
-  DOMString quality;
+  double quality;
 };
 </xmp>
 
@@ -1853,7 +1852,7 @@ dictionary ImageDetails {
     is recommended to support at least "JPEG" and "PNG".
 
   1. [=Resolve an embedder promise=] given |controlledframe|, |resultPromise|,
-      and a `data:` [=/URL=] that contains |imageData|.
+      and the result of [=URL serializer|serializing=] a `data:` [=/URL=] that contains |imageData|.
 
 </div>
 
