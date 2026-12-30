@@ -282,7 +282,7 @@ embedding sites more control over that embedded content.
 
 Since this is a particularly powerful API, its use and availability makes an app
 a target of various types of hacking. As a result, this API is limited to use in
-[[Isolated-Web-Apps|Isolated Web Applications]] (IWAs) which have addtional
+[[Isolated-Web-Apps|Isolated Web Applications]] (IWAs) which have additional
 safeguards in place to protect users and developers.  IWAs are not a normal web
 application and can exist only at a special 'isolated-app:' scheme. This means
 by design that this API will not be available to normal web pages.
@@ -1958,9 +1958,9 @@ Each {{HTMLControlledFrameElement}} has a <dfn>load counter</dfn> which is a num
 
 Each time a {{onloadstart}} event fires, [=load counter=] increases by 1.
 
-Each time a {{onloadabort}} event fires, [=load counter=] decreses by 1.
+Each time a {{onloadabort}} event fires, [=load counter=] decreases by 1.
 
-Each time a {{onloadcommit}} event fires, [=load counter=] decreses by 1.
+Each time a {{onloadcommit}} event fires, [=load counter=] decreases by 1.
 
 When [=load counter=] changes from a non-zero number to 0, [=fire a "loadstop" event=].
 
@@ -2050,7 +2050,7 @@ Each {{DialogController}} has:
 
       - A boolean <dfn for=DialogController>accept</dfn>, initially set to `false`.
 
-      - A DOMString <dfn for=DialogController>response</dfn>, initally an empty string.
+      - A DOMString <dfn for=DialogController>response</dfn>, initially an empty string.
 
 <div>
 
