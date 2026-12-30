@@ -6,7 +6,7 @@
   <link href="https://www.w3.org/StyleSheets/TR/2021/cg-draft" rel="stylesheet">
   <meta content="Bikeshed version b7db7e507, updated Mon Dec 21 19:47:47 2026 -0800" name="generator">
   <link href="https://wicg.github.io/controlled-frame/" rel="canonical">
-  <meta content="2199f69c7e0e6baef5eb8b33c3159fbf5b05152d" name="revision">
+  <meta content="71645a05e0bad4f52e8dbfa847ee5de2bfd87d47" name="revision">
   <meta content="dark light" name="color-scheme">
   <link href="https://www.w3.org/StyleSheets/TR/2021/dark.css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css">
 <style>
@@ -759,7 +759,7 @@ var[data-var-color="6"] { --var-vg: #FFBCF2; }
   <div class="head">
    <h1 class="no-ref p-name" id="title">Controlled Frame API</h1>
    <p id="w3c-state"><a href="https://www.w3.org/standards/types/#CG-DRAFT">Draft Community Group Report</a>,
-    <time class="dt-updated" datetime="2026-12-24">24 December 2026</time></p>
+    <time class="dt-updated" datetime="2026-12-30">30 December 2026</time></p>
    <div data-fill-with="spec-metadata">
     <dl>
      <dt>This version:
@@ -921,7 +921,7 @@ the embedded site, including content which <code><a data-link-type="element" hre
 embedding sites more control over that embedded content.</p>
    <p>Since this is a particularly powerful API, its use and availability makes an app
 a target of various types of hacking. As a result, this API is limited to use in
-<a data-link-type="biblio" href="#biblio-isolated-web-apps" title="Isolated Web Apps Explainer">Isolated Web Applications</a> (IWAs) which have addtional
+<a data-link-type="biblio" href="#biblio-isolated-web-apps" title="Isolated Web Apps Explainer">Isolated Web Applications</a> (IWAs) which have additional
 safeguards in place to protect users and developers.  IWAs are not a normal web
 application and can exist only at a special 'isolated-app:' scheme. This means
 by design that this API will not be available to normal web pages.</p>
@@ -2699,8 +2699,8 @@ is recommended to support at least "JPEG" and "PNG".</p>
    </ul>
    <p>Each <code class="idl"><a data-link-type="idl" href="#htmlcontrolledframeelement" id="ref-for-htmlcontrolledframeelement①①">HTMLControlledFrameElement</a></code> has a <dfn class="dfn-paneled" data-dfn-type="dfn" data-noexport id="load-counter">load counter</dfn> which is a number that is initially zero.</p>
    <p>Each time a <code class="idl"><a data-link-type="idl" href="#dom-htmlcontrolledframeelement-onloadstart" id="ref-for-dom-htmlcontrolledframeelement-onloadstart②">onloadstart</a></code> event fires, <a data-link-type="dfn" href="#load-counter" id="ref-for-load-counter">load counter</a> increases by 1.</p>
-   <p>Each time a <code class="idl"><a data-link-type="idl" href="#dom-htmlcontrolledframeelement-onloadabort" id="ref-for-dom-htmlcontrolledframeelement-onloadabort②">onloadabort</a></code> event fires, <a data-link-type="dfn" href="#load-counter" id="ref-for-load-counter①">load counter</a> decreses by 1.</p>
-   <p>Each time a <code class="idl"><a data-link-type="idl" href="#dom-htmlcontrolledframeelement-onloadcommit" id="ref-for-dom-htmlcontrolledframeelement-onloadcommit②">onloadcommit</a></code> event fires, <a data-link-type="dfn" href="#load-counter" id="ref-for-load-counter②">load counter</a> decreses by 1.</p>
+   <p>Each time a <code class="idl"><a data-link-type="idl" href="#dom-htmlcontrolledframeelement-onloadabort" id="ref-for-dom-htmlcontrolledframeelement-onloadabort②">onloadabort</a></code> event fires, <a data-link-type="dfn" href="#load-counter" id="ref-for-load-counter①">load counter</a> decreases by 1.</p>
+   <p>Each time a <code class="idl"><a data-link-type="idl" href="#dom-htmlcontrolledframeelement-onloadcommit" id="ref-for-dom-htmlcontrolledframeelement-onloadcommit②">onloadcommit</a></code> event fires, <a data-link-type="dfn" href="#load-counter" id="ref-for-load-counter②">load counter</a> decreases by 1.</p>
    <p>When <a data-link-type="dfn" href="#load-counter" id="ref-for-load-counter③">load counter</a> changes from a non-zero number to 0, <a data-link-type="dfn" href="#fire-a-loadstop-event" id="ref-for-fire-a-loadstop-event">fire a "loadstop" event</a>.</p>
    <h4 class="heading settled" data-level="3.7.1" id="event-consolemessage"><span class="secno">3.7.1. </span><span class="content">consolemessage</span><a class="self-link" href="#event-consolemessage"></a></h4>
 <pre class="def highlight idl" data-language="webidl">[<a class="idl-code" data-link-type="extended-attribute" href="https://webidl.spec.whatwg.org/#Exposed" id="ref-for-Exposed①">Exposed</a>=Window, <a class="idl-code" data-link-type="extended-attribute" href="https://wicg.github.io/isolated-web-apps/isolated-contexts.html#IsolatedContext" id="ref-for-IsolatedContext①">IsolatedContext</a>]
@@ -2778,7 +2778,7 @@ dictionary <dfn class="dfn-paneled idl-code" data-dfn-type="dictionary" data-exp
     <li data-md>
      <p>A boolean <dfn class="dfn-paneled" data-dfn-for="DialogController" data-dfn-type="dfn" data-noexport id="dialogcontroller-accept">accept</dfn>, initially set to <code>false</code>.</p>
     <li data-md>
-     <p>A DOMString <dfn class="dfn-paneled" data-dfn-for="DialogController" data-dfn-type="dfn" data-noexport id="dialogcontroller-response">response</dfn>, initally an empty string.</p>
+     <p>A DOMString <dfn class="dfn-paneled" data-dfn-for="DialogController" data-dfn-type="dfn" data-noexport id="dialogcontroller-response">response</dfn>, initially an empty string.</p>
    </ul>
    <div>
     <p>The <dfn class="dfn-paneled idl-code" data-dfn-for="DialogController" data-dfn-type="method" data-export data-lt="okay(response)|okay()" id="dom-dialogcontroller-okay"><code>okay(<var>response</var>)</code></dfn> method steps are:</p>
