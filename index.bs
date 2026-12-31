@@ -951,7 +951,7 @@ A <dfn>content script config</dfn> is a [=struct=] with the following
   [=classic script=] is executed using the [=embedded navigable=]'s
   [=active document=]'s [=relevant settings object=].
 
-  1. If |urlString| is not an [=valid URL string=], then:
+  1. If |urlString| is not a [=valid URL string=], then:
 
       1. Run |completionSteps| given 0, `false`, and "".
 
