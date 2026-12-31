@@ -764,7 +764,7 @@ Frame's [=embedded navigable=]'s [=current session history entry=]'s
       and return |result|.
 
   1. [=Queue a global task=] on the [=navigation and traversal task source=] of
-      |embeddedNavigable|'s [=node document=]'s [=relevant global object=] that
+      |embeddedNavigable|'s [=active document=]'s [=relevant global object=] that
       will run the following steps:
 
       1. Let |canGoBack| be `true` if |embeddedNavigable|'s
@@ -791,7 +791,7 @@ Frame's [=embedded navigable=]'s [=current session history entry=]'s
       and return |result|.
 
   1. [=Queue a global task=] on the [=navigation and traversal task source=] of
-      |embeddedNavigable|'s [=node document=]'s [=relevant global object=] that
+      |embeddedNavigable|'s [=active document=]'s [=relevant global object=] that
       will run the following steps:
 
       1. Let |step| be |embeddedNavigable|'s [=current session history step=].
@@ -843,7 +843,7 @@ Frame's [=embedded navigable=]'s [=current session history entry=]'s
   1. If |embeddedNavigable| is null, return.
 
   1. [=Queue a global task=] on the [=navigation and traversal task source=] of
-      |embeddedNavigable|'s [=node document=]'s [=relevant global object=] that
+      |embeddedNavigable|'s [=active document=]'s [=relevant global object=] that
       will [=reload=] |embeddedNavigable| given a
       [=user navigation involvement=] of "[=none=]".
 
@@ -857,7 +857,7 @@ Frame's [=embedded navigable=]'s [=current session history entry=]'s
   1. If |embeddedNavigable| is null, return.
 
   1. [=Queue a global task=] on the [=navigation and traversal task source=] of
-      |embeddedNavigable|'s [=node document=]'s [=relevant global object=] that
+      |embeddedNavigable|'s [=active document=]'s [=relevant global object=] that
       will [=stop loading=] |embeddedNavigable|.
 
 </div>
