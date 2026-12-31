@@ -1847,7 +1847,7 @@ dictionary ImageDetails {
      inclusive, then [=reject an embedder promise=] given |controlledframe|,
      |resultPromise|, and a {{TypeError}}, and abort these steps.
 
-  1. Let |imageData| be a an image showing the visible region of the embedded
+  1. Let |imageData| be an image showing the visible region of the embedded
       content encoded in |optionsFormat| at quality |optionsQuality|.
 
     Note: The set of supported image formats is implementation-defined, but it
@@ -3327,7 +3327,7 @@ interface WebRequestSendHeadersEvent : WebRequestEvent {};
 
 Each {{WebRequest}} has an associated:
  * <dfn for=WebRequest>interceptors</dfn>, which is a [=list=] of
-    {{WebRequestInterceptor}}s, intially «».
+    {{WebRequestInterceptor}}s, initially «».
 
 Note: [=WebRequest/Interceptors=] will be written to from tasks
     on the <{controlledframe}> element's event loop, but read [=in parallel=]
