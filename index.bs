@@ -3633,17 +3633,16 @@ Each {{WebRequestResponseStartedEvent}} has an associated:
 
   1. Let |client| be |request|'s [=request/client=].
 
-  1. If |client| is null, return an empty [=list=] and `false`.
+  1. If |client| is null, return an empty [=list=].
 
   1. Let |window| be the [=owning Window of an environment settings object=]
       given |client|.
 
-  1. If |window| is null then return an empty [=list=] and `false`.
+  1. If |window| is null then return an empty [=list=].
 
   1. Let |navigable| be |window|'s [=Window/navigable=].
 
-  1. If |navigable| or its [=controlledFrameEmbedderParent=] is null, return an empty [=list=]
-      and `false`.
+  1. If |navigable| or its [=controlledFrameEmbedderParent=] is null, return an empty [=list=].
 
   1. Let |controlledFrame| be |navigable|'s [=controlledFrameEmbedderParent=].
 
