@@ -366,11 +366,11 @@ interface HTMLControlledFrameElement : HTMLElement {
       optional ClearDataOptions options = {},
       optional ClearDataTypeSet types = {});
     Promise<boolean> getAudioState();
-    Promise<long> getZoom();
+    Promise<float> getZoom();
     Promise<DOMString> getZoomMode();
     Promise<boolean> isAudioMuted();
     undefined setAudioMuted(boolean mute);
-    Promise<undefined> setZoom(long zoomFactor);
+    Promise<undefined> setZoom(float zoomFactor);
     Promise<undefined> setZoomMode(DOMString zoomMode);
 
     // Capture methods.
@@ -1660,10 +1660,10 @@ The <dfn method for=HTMLControlledFrameElement>setZoomMode(|zoomMode|)</dfn> met
 
 1. Return |p| and run the remaining steps [=in parallel=].
 
-1. Let |currentZoomMode| be the result of {{HTMLControlledFrameElement/getZoomMode}} given |controlledframe|.
+1. Let |currentZoomMode| be |controlledframe|'s [=HTMLControlledFrameElement/zoomMode=].
 
 1. If |currentZoomMode| equals |zoomMode|, [=resolve an embedder promise=]
-    given |controlledframe| and |p|.
+    given |controlledframe| and |p|, and abort these steps.
 
 1. Set |controlledframe|'s [=HTMLControlledFrameElement/zoomMode=] to |zoomMode|.
 
