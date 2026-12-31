@@ -1372,7 +1372,7 @@ implementation of this isolation that can be implemented by all browsers.
 
 <xmp class="idl">
 dictionary ClearDataOptions {
-  long since;
+  long long since;
 };
 
 dictionary ClearDataTypeSet {
@@ -1388,7 +1388,7 @@ dictionary ClearDataTypeSet {
 
 <div algorithm>
   To <dfn>empty a [=storage bottle=]</dfn> given a [=storage bucket=] |bucket|,
-  a [=storage identifier=] |identifier|, and a {{long}} |since|, run the
+  a [=storage identifier=] |identifier|, and a {{long long}} |since|, run the
   following steps:
 
   Note: If possible, the [=user agent=] should only remove data that has been
@@ -1418,7 +1418,7 @@ dictionary ClearDataTypeSet {
   1. Let |clearSince| be 0.
 
   1. If |options|["{{ClearDataOptions/since}}"] is defined, set |clearSince| to
-      options|["{{ClearDataOptions/since}}"].
+      |options|["{{ClearDataOptions/since}}"].
 
   1. Let |embeddingOrigin| be the [=environment/top-level origin=] of
       |controlledframe|'s [=relevant settings object=].
