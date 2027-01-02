@@ -1956,11 +1956,11 @@ The navigation events:
 
 Each {{HTMLControlledFrameElement}} has a <dfn>load counter</dfn> which is a number that is initially zero.
 
-Each time a {{onloadstart}} event fires, [=load counter=] increases by 1.
+Each time a [`loadstart`](#event-loadstart) event fires, [=load counter=] increases by 1.
 
-Each time a {{onloadabort}} event fires, [=load counter=] decreases by 1.
+Each time a [`loadabort`](#event-loadabort) event fires, [=load counter=] decreases by 1.
 
-Each time a {{onloadcommit}} event fires, [=load counter=] decreases by 1.
+Each time a [`loadcommit`](#event-loadcommit) event fires, [=load counter=] decreases by 1.
 
 When [=load counter=] changes from a non-zero number to 0, [=fire a "loadstop" event=].
 
@@ -4900,7 +4900,7 @@ The [=HTTP-network-or-cache fetch=] algorithm is monkey patched as follows:
 
           1. <ins>If |username| and |password| are null, then set them to</ins>
               the result of prompting the end user for a username and password,
-              respectively, in |request|'s [=request/window=].
+              respectively, in |request|'s [=request/traversable for user prompts=].
 
   17. If response’s status is 407, then:
 
