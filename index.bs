@@ -4594,7 +4594,7 @@ A <dfn>WebRequestEvent result</dfn> is a [=struct=] with the following
   |request|, a [=/response=] |response|, and a {{RequestedHeaders}}
   |requestedHeaders|, run the following steps:
 
-  1. Let |response| be a [=new=] {{WebRequestResponse}} with the following fields:
+  1. Let |webRequestResponse| be a [=new=] {{WebRequestResponse}} with the following fields:
 
       : [=WebRequestResponse/statusCode=]
       :: |response|'s [=response/status=].
@@ -4614,12 +4614,12 @@ A <dfn>WebRequestEvent result</dfn> is a [=struct=] with the following
           the remote IP address used when sending |request|.</span>
 
   1. If |requestedHeaders| is not "{{RequestedHeaders/none}}", then set
-      |response|'s [=WebRequestResponse/headers=] to the result of
+      |webRequestResponse|'s [=WebRequestResponse/headers=] to the result of
       calling [=convert a header list to a Headers object=] given
       |response|'s [=response/header list=], |requestedHeaders|, and isRequest
       equal to `false`.
 
-  1. Return |response|.
+  1. Return |webRequestResponse|.
 
 </div>
 
